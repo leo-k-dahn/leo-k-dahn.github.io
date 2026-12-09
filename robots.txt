@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After publishing, replace the address below with your real site address.
-Sitemap: https://YOUR-USERNAME.github.io/sitemap.xml
+Sitemap: https://leo-k-dahn.github.io/sitemap.xml
