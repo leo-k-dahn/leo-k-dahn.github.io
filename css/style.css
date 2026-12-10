@@ -179,3 +179,6 @@ footer p { margin: 0; }
     animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
   }
 }
+
+/* Keep the portrait proportional despite its HTML dimensions. */
+.hero-photo { height: auto; }
