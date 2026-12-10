@@ -59,6 +59,16 @@ p { margin: 0 0 1rem; }
 
 /* Hero */
 .hero { padding-top: 4rem; }
+.hero-layout { display: grid; gap: 1.6rem; align-items: center; }
+.hero-photo {
+  display: block;
+  width: min(100%, 18rem);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 22%;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
 .eyebrow { color: var(--accent); font-family: ui-monospace, Menlo, Consolas, monospace; margin-bottom: .4rem; }
 h1 { font-size: clamp(2.4rem, 9vw, 4rem); line-height: 1.1; margin: 0 0 .8rem; }
 .tagline { font-size: 1.2rem; color: var(--accent-2); }
@@ -109,6 +119,8 @@ footer {
   .menu-btn { display: none; }
   .nav { display: flex !important; flex-direction: row; width: auto; padding: 0; gap: 1.2rem; }
   .grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-layout { grid-template-columns: minmax(0, 1fr) minmax(220px, 280px); gap: 2rem; }
+  .hero-photo { width: 100%; justify-self: end; }
   .quotes { grid-template-columns: repeat(3, 1fr); }
 }
 
